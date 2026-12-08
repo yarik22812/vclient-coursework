@@ -3,8 +3,8 @@ PROJECT_BRIEF          = "Клиентская программа для обм�
 OUTPUT_DIRECTORY       = docs
 OUTPUT_LANGUAGE        = Russian
 
-INPUT                  = include src
-RECURSIVE              = YES
+INPUT                  = include/authentication.hpp include/client_options.hpp include/credentials.hpp include/data_io.hpp include/tcp_client.hpp src/main.cpp src/authentication.cpp src/credentials.cpp src/data_io.cpp src/client_options.cpp src/tcp_client.cpp
+RECURSIVE              = NO
 FILE_PATTERNS          = *.h *.hpp *.cpp
 
 GENERATE_HTML          = YES
@@ -12,5 +12,5 @@ HTML_OUTPUT            = html
 GENERATE_LATEX         = NO
 
 EXTRACT_ALL            = YES
-EXTRACT_PRIVATE        = YES
+EXTRACT_PRIVATE        = NO
 WARN_IF_UNDOCUMENTED   = YES
